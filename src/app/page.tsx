@@ -30,21 +30,13 @@ export default function LandingPage() {
       <NavbarStyleApple
       navItems={[
         {
-          name: "Endereço",
-          id: "address",
-        },
+          name: "Endereço",          id: "address"},
         {
-          name: "Informações",
-          id: "info",
-        },
+          name: "Informações",          id: "info"},
         {
-          name: "Ações",
-          id: "actions",
-        },
+          name: "Ações",          id: "actions"},
         {
-          name: "Avaliações",
-          id: "reviews",
-        },
+          name: "Avaliações",          id: "reviews"},
       ]}
       brandName="Parque Itapê"
     />
@@ -52,18 +44,16 @@ export default function LandingPage() {
 
   <div id="hero" data-section="hero">
       <HeroLogoBillboard
-      background="circleGradient"
+      background={{ variant: "radial-gradient" }}
       logoText="Parque Itapê"
       description="Supermercado - ⭐ 4,0 (2 avaliações)"
       buttons={[
         {
-          text: "Ver Rotas",
-          href: "#actions",
-        },
+          text: "Ver Rotas",          href: "#actions"},
       ]}
       imageSrc="http://img.b2bpic.net/free-vector/flat-e-commerce-logo-collection_23-2148934482.jpg"
       imageAlt="Logo do Supermercado Parque Itapê"
-      mediaAnimation="reveal-blur"
+      mediaAnimation="blur-reveal"
     />
   </div>
 
@@ -75,19 +65,15 @@ export default function LandingPage() {
       description="Localizado em Itapetininga, SP, o Parque Itapê oferece conveniência e qualidade para suas compras diárias. Encontre-nos facilmente!"
       bulletPoints={[
         {
-          title: "Endereço Completo",
-          description: "Av José Pereira dos Santos Junior, N° 503, Parque Itapê, Itapetininga - SP",
-          icon: MapPin,
+          title: "Endereço Completo",          description: "Av José Pereira dos Santos Junior, N° 503, Parque Itapê, Itapetininga - SP",          icon: MapPin,
         },
         {
-          title: "Código Plus",
-          description: "CWP8+75 Itapetininga, São Paulo",
-          icon: Code,
+          title: "Código Plus",          description: "CWP8+75 Itapetininga, São Paulo",          icon: Code,
         },
       ]}
       imageSrc="http://img.b2bpic.net/free-vector/map-rome-with-flat-design_23-2147637264.jpg"
       imageAlt="Mapa com localização do Parque Itapê"
-      mediaAnimation="reveal-blur"
+      mediaAnimation="blur-reveal"
     />
   </div>
 
@@ -98,24 +84,15 @@ export default function LandingPage() {
       description="Fique por dentro dos detalhes para planejar sua visita ao Parque Itapê. Estamos aqui para ajudar!"
       accordionItems={[
         {
-          id: "1",
-          title: "Horário de Funcionamento",
-          content: "Não informado. Por favor, entre em contato diretamente para obter os horários atualizados.",
-        },
+          id: "1",          title: "Horário de Funcionamento",          content: "Não informado. Por favor, entre em contato diretamente para obter os horários atualizados."},
         {
-          id: "2",
-          title: "Telefone para Contato",
-          content: "Não informado. Sugerimos verificar em listas telefônicas locais ou Google Maps.",
-        },
+          id: "2",          title: "Telefone para Contato",          content: "Não informado. Sugerimos verificar em listas telefônicas locais ou Google Maps."},
         {
-          id: "3",
-          title: "Website Oficial",
-          content: "Não informado. Este site serve como um ponto de referência para informações básicas.",
-        },
+          id: "3",          title: "Website Oficial",          content: "Não informado. Este site serve como um ponto de referência para informações básicas."},
       ]}
       imageSrc="http://img.b2bpic.net/free-vector/flat-call-center-avatar-collection_23-2147939871.jpg"
       imageAlt="Ilustração de informações de supermercado"
-      mediaAnimation="reveal-blur"
+      mediaAnimation="blur-reveal"
     />
   </div>
 
@@ -125,61 +102,36 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "1",
-          name: "Elivelton Dias de Carvalho",
-          handle: "Local Guide",
-          testimonial: "Ótimo lugar para fazer compras! Sempre encontro tudo o que preciso com facilidade.",
-          imageSrc: "http://img.b2bpic.net/free-photo/crazy-sports-man-funny-expression_1194-3317.jpg",
-        },
+          id: "1",          name: "Elivelton Dias de Carvalho",          handle: "Local Guide",          testimonial: "Ótimo lugar para fazer compras! Sempre encontro tudo o que preciso com facilidade.",          imageSrc: "http://img.b2bpic.net/free-photo/crazy-sports-man-funny-expression_1194-3317.jpg"},
         {
-          id: "2",
-          name: "Robson Mattos",
-          handle: "Cliente Satisfeito",
-          testimonial: "Atendimento excelente e produtos frescos. Recomendo o Parque Itapê a todos!",
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-overjoyed-woman-rejoicing-her-success_74855-3513.jpg",
-        },
+          id: "2",          name: "Robson Mattos",          handle: "Cliente Satisfeito",          testimonial: "Atendimento excelente e produtos frescos. Recomendo o Parque Itapê a todos!",          imageSrc: "http://img.b2bpic.net/free-photo/happy-overjoyed-woman-rejoicing-her-success_74855-3513.jpg"},
         {
-          id: "3",
-          name: "Maria Silva",
-          handle: "Moradora Local",
-          testimonial: "Um supermercado completo, com boa variedade e preços justos. Virei cliente!",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-beige-turtleneck-smiling-broadly-showing-teeth_141793-55127.jpg",
-        },
+          id: "3",          name: "Maria Silva",          handle: "Moradora Local",          testimonial: "Um supermercado completo, com boa variedade e preços justos. Virei cliente!",          imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-beige-turtleneck-smiling-broadly-showing-teeth_141793-55127.jpg"},
         {
-          id: "4",
-          name: "João Pereira",
-          handle: "Visitante Casual",
-          testimonial: "Localização conveniente e ambiente organizado. Uma ótima opção para as compras do dia a dia.",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-young-redhead-caucasian-woman-smiling-cheerfully_273609-9095.jpg",
-        },
+          id: "4",          name: "João Pereira",          handle: "Visitante Casual",          testimonial: "Localização conveniente e ambiente organizado. Uma ótima opção para as compras do dia a dia.",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-young-redhead-caucasian-woman-smiling-cheerfully_273609-9095.jpg"},
       ]}
       title="⭐ O que dizem nossos clientes"
       description="A satisfação dos nossos clientes é a nossa prioridade. Veja as experiências de quem já visitou o Parque Itapê."
+      animationType="blur-reveal"
     />
   </div>
 
   <div id="actions" data-section="actions">
       <ContactCTA
       useInvertedBackground={true}
-      background="circleGradient"
+      background={{ variant: "radial-gradient" }}
       tag="Ações Rápidas"
       title="Conecte-se com o Parque Itapê"
       description="Facilite sua visita ou compartilhe nossa localização com amigos e familiares com apenas um clique."
       buttons={[
         {
-          text: "Ver Rotas",
-          href: "https://www.google.com/maps/dir/?api=1&destination=Av+José+Pereira+dos+Santos+Junior,+N°+503,+Parque+Itapê,+Itapetininga+-+SP",
-          icon: MapPin,
+          text: "Ver Rotas",          href: "https://www.google.com/maps/dir/?api=1&destination=Av+José+Pereira+dos+Santos+Junior,+N°+503,+Parque+Itapê,+Itapetininga+-+SP"
         },
         {
-          text: "Salvar Local",
-          href: "#",
-          icon: Bookmark,
+          text: "Salvar Local",          href: "#"
         },
         {
-          text: "Compartilhar",
-          href: "#",
-          icon: Share2,
+          text: "Compartilhar",          href: "#"
         },
       ]}
     />
@@ -192,14 +144,10 @@ export default function LandingPage() {
       socialLinks={[
         {
           icon: Instagram,
-          href: "#",
-          ariaLabel: "Instagram",
-        },
+          href: "#",          ariaLabel: "Instagram"},
         {
           icon: Facebook,
-          href: "#",
-          ariaLabel: "Facebook",
-        },
+          href: "#",          ariaLabel: "Facebook"},
       ]}
     />
   </div>
